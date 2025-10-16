@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: runner-liv
+  cloud:
+    config:
+      uri: ${SPRING_CLOUD_CONFIG_URI:https://config-server-liv:8888}
+  datasource:
+    url: jdbc:postgresql://localhost:5432/database-liv
+    username: user
+    password: pass
+logging:
+  level:
+    root: info
+custom:
+  config:
+    value: default-value-liv
